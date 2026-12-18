@@ -1,0 +1,1 @@
+Para recuperar sua senha, clique em Esqueci minha senha na tela de login. Voce recebe um link por email valido por 60 minutos. Se o link expirar, solicite um novo na mesma tela.

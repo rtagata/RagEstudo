@@ -1,0 +1,8 @@
+bin/
+obj/
+.idea/
+*.user
+*.suo
+.vs/
+documentos-estado.json
+*.db
